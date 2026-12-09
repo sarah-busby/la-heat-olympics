@@ -27,6 +27,6 @@ LA28. (n.d.). 2028 Olympic & Paralympic competition venues. Retrieved November 2
 
 Microsoft Open Source, Matt McFarland, Rob Emanuele, Dan Morris, & Tom Augspurger (2022). microsoft/PlanetaryComputer: October 2022 (Version 2022.10.28) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.7261897  
 
-U.S. Census Bureau. (2026). TIGER/Line Shapefiles: tl_2026_us_uac20 (2020 Census Urban Areas) [Data set]. U.S. Department of Commerce. census.gov  
+U.S. Census Bureau. (2026). TIGER/Line Shapefiles: tl_2026_us_uac20 (2020 Census Urban Areas) [Data set]. U.S. Department of Commerce. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html    
 
 Venues of the 2028 Summer Olympics and Paralympics. (2026, November 1). In Wikipedia. Retrieved November 24, 2026, from https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics
