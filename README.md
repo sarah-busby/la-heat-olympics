@@ -10,9 +10,9 @@ la-heat-olympics
 └── README.md
 └── la-urban-heat-analysis.ipynb   # Main analysis
 └── .gitignore
-    └── data                       
-        └── tl_2026_us_uac20/      # US Urban area shapefiles 
-        └── la28-facilities.csv    # LA28 facility descriptions and locations
+└── data                       
+    └── tl_2026_us_uac20/      # US Urban area shapefiles 
+    └── la28-facilities.csv    # LA28 facility descriptions and locations
 ```
 
 ## Data Access
